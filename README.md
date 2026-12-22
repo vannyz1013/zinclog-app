@@ -3,4 +3,4 @@
 Academic project management and documentation. This repository holds only the
 built static site, published with GitHub Pages. The source is private.
 
-Built from source commit f0488f3.
+Built from source commit 9f6405c.
